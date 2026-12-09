@@ -1,3 +1,5 @@
+Automatically places blocks from provided inventory to maximally cover input images, then publishes block placement plan.
+
 ## Build
 ```
 mkdir -p rasterman_ws/src
