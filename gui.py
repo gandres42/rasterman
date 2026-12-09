@@ -143,3 +143,6 @@ class Api:
 api = Api()
 window = webview.create_window('Rasterman', 'index.html', js_api=api, frameless=True, easy_drag=False)
 webview.start()
+
+# Window closed: hard-exit so lingering worker threads can't keep the process alive
+os._exit(0)
